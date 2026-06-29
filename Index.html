@@ -1,0 +1,2163 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feliz Cumpleaños Papá ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(180deg,#050505,#111,#050505);
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+section{
+
+min-height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+padding:50px 25px;
+
+text-align:center;
+
+}
+
+h1{
+
+font-size:58px;
+
+font-family:'Great Vibes',cursive;
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+text-shadow:0 0 20px rgba(255,215,0,.6);
+
+}
+
+h2{
+
+font-size:40px;
+
+margin-bottom:25px;
+
+color:#FFD700;
+
+}
+
+h3{
+
+font-size:28px;
+
+margin-bottom:15px;
+
+}
+
+p{
+
+max-width:950px;
+
+font-size:22px;
+
+line-height:1.9;
+
+margin-bottom:18px;
+
+}
+
+img{
+
+max-width:100%;
+
+border-radius:18px;
+
+box-shadow:0 0 35px rgba(255,215,0,.35);
+
+}
+
+.btn{
+
+margin-top:40px;
+
+padding:18px 45px;
+
+background:#FFD700;
+
+color:black;
+
+border:none;
+
+border-radius:50px;
+
+font-size:20px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+
+background:white;
+
+}
+
+.fade{
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:1.2s;
+
+}
+
+.fade.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+.hero{
+
+position:relative;
+
+}
+
+.hero img{
+
+width:350px;
+
+margin:30px 0;
+
+border:6px solid #FFD700;
+
+}
+
+.nombre{
+
+font-size:32px;
+
+font-weight:bold;
+
+color:white;
+
+margin-top:10px;
+
+}
+
+.edad{
+
+font-size:22px;
+
+color:#FFD700;
+
+margin-bottom:30px;
+
+}
+
+/* ============================= */
+/*      FONDO CON PARTÍCULAS     */
+/* ============================= */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:
+radial-gradient(circle at 20% 20%,rgba(255,215,0,.08),transparent 25%),
+radial-gradient(circle at 80% 40%,rgba(255,215,0,.06),transparent 25%),
+radial-gradient(circle at 50% 80%,rgba(255,215,0,.08),transparent 30%);
+
+animation:fondo 18s linear infinite;
+
+pointer-events:none;
+
+z-index:-2;
+
+}
+
+@keyframes fondo{
+
+0%{
+
+transform:scale(1) rotate(0deg);
+
+}
+
+50%{
+
+transform:scale(1.15) rotate(2deg);
+
+}
+
+100%{
+
+transform:scale(1) rotate(0deg);
+
+}
+
+}
+
+/* ============================= */
+/*          BRILLOS              */
+/* ============================= */
+
+.sparkle{
+
+position:fixed;
+
+width:6px;
+
+height:6px;
+
+background:#FFD700;
+
+border-radius:50%;
+
+box-shadow:0 0 15px gold;
+
+animation:flotar linear infinite;
+
+opacity:.8;
+
+pointer-events:none;
+
+}
+
+@keyframes flotar{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+85%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120px);
+
+opacity:0;
+
+}
+
+}
+
+/* ============================= */
+/*        TARJETAS               */
+/* ============================= */
+
+.card{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(14px);
+
+border:1px solid rgba(255,215,0,.25);
+
+border-radius:25px;
+
+padding:45px;
+
+max-width:1100px;
+
+box-shadow:0 0 35px rgba(255,215,0,.18);
+
+}
+
+/* ============================= */
+/*         GALERÍA               */
+/* ============================= */
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+
+gap:35px;
+
+width:100%;
+
+max-width:1450px;
+
+margin-top:40px;
+
+}
+
+.photo{
+
+background:#111;
+
+padding:20px;
+
+border-radius:25px;
+
+border:1px solid rgba(255,215,0,.25);
+
+transition:.5s;
+
+}
+
+.photo:hover{
+
+transform:translateY(-10px) scale(1.02);
+
+box-shadow:0 0 35px rgba(255,215,0,.45);
+
+}
+
+.photo img{
+
+width:100%;
+
+height:430px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+}
+
+.photo p{
+
+margin-top:18px;
+
+font-size:20px;
+
+font-style:italic;
+
+}
+
+/* ============================= */
+/*      CAJA DE REGALO           */
+/* ============================= */
+
+.regalo{
+
+font-size:150px;
+
+cursor:pointer;
+
+transition:.5s;
+
+animation:latido 1.8s infinite;
+
+}
+
+.regalo:hover{
+
+transform:scale(1.15);
+
+}
+
+@keyframes latido{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/* ============================= */
+/*      CONFETI                  */
+/* ============================= */
+
+.confetti{
+
+position:fixed;
+
+top:-20px;
+
+width:10px;
+
+height:20px;
+
+animation:caer linear forwards;
+
+pointer-events:none;
+
+}
+
+@keyframes caer{
+
+0%{
+
+transform:translateY(-100px) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(110vh) rotate(900deg);
+
+}
+
+}
+
+/* ============================= */
+/*      RESPONSIVE               */
+/* ============================= */
+
+@media(max-width:768px){
+
+h1{
+
+font-size:42px;
+
+}
+
+h2{
+
+font-size:28px;
+
+}
+
+p{
+
+font-size:18px;
+
+}
+
+.hero img{
+
+width:250px;
+
+}
+
+.photo img{
+
+height:300px;
+
+}
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===========================
+     BRILLOS DORADOS
+=========================== -->
+
+<script>
+
+for(let i=0;i<45;i++){
+
+const s=document.createElement("div");
+
+s.className="sparkle";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.animationDuration=(8+Math.random()*10)+"s";
+
+s.style.animationDelay=Math.random()*10+"s";
+
+document.body.appendChild(s);
+
+}
+
+</script>
+
+<!-- ===========================
+      PORTADA
+=========================== -->
+
+<section class="hero fade">
+
+<img src="foto1.jpg">
+
+<h1>Feliz Cumpleaños Papá ❤️</h1>
+
+<div class="nombre">
+
+NILTON RAMÍREZ
+
+</div>
+
+<div class="edad">
+
+49 AÑOS
+
+</div>
+
+<p>
+
+Hoy no celebramos solamente un cumpleaños...
+
+<br><br>
+
+Celebramos la vida de un hombre extraordinario.
+
+<br><br>
+
+Un esposo ejemplar.
+
+<br>
+
+Un padre incondicional.
+
+<br>
+
+Un abuelo maravilloso.
+
+<br>
+
+Y el mejor ejemplo que nuestra familia pudo tener.
+
+</p>
+
+<button class="btn"
+
+onclick="document.getElementById('mensaje').scrollIntoView({behavior:'smooth'})">
+
+Comenzar la sorpresa ❤️
+
+</button>
+
+</section>
+
+<!-- ===========================
+      MENSAJE
+=========================== -->
+
+<section id="mensaje" class="fade">
+
+<div class="card">
+
+<h2>
+
+Para nuestro querido papá ❤️
+
+</h2>
+
+<p>
+
+Hoy no queremos celebrar solamente un cumpleaños.
+
+<br><br>
+
+Hoy queremos celebrar a un hombre extraordinario.
+
+<br><br>
+
+A un hombre que con esfuerzo, disciplina y amor construyó una familia llena de valores.
+
+<br><br>
+
+A un hombre que nos enseñó que los sueños se alcanzan trabajando duro, que las dificultades se enfrentan con valentía y que la familia siempre debe permanecer unida.
+
+<br><br>
+
+Gracias por cada madrugada en la que te levantaste a luchar por nosotros.
+
+<br><br>
+
+Gracias por cada sacrificio que hiciste en silencio.
+
+<br><br>
+
+Gracias por cada consejo que nos ayudó a ser mejores personas.
+
+<br><br>
+
+Gracias por enseñarnos con tu ejemplo que la palabra, el respeto y la honestidad tienen un valor inmenso.
+
+<br><br>
+
+Has sido nuestro guía.
+
+<br>
+
+Nuestro apoyo.
+
+<br>
+
+Nuestro ejemplo.
+
+<br>
+
+Nuestro héroe.
+
+<br><br>
+
+Has estado presente en nuestros triunfos y también en nuestros momentos difíciles.
+
+<br><br>
+
+Nos has enseñado a nunca rendirnos.
+
+<br><br>
+
+A levantarnos cuando las cosas parecen imposibles.
+
+<br><br>
+
+Y a creer siempre en nosotros mismos.
+
+</p>
+
+<button class="btn"
+
+onclick="document.getElementById('galeria').scrollIntoView({behavior:'smooth'})">
+
+Continuar ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+        CAPÍTULO 1
+=========================================== -->
+
+<section id="galeria" class="fade">
+
+<h1>Nuestra Historia ❤️</h1>
+
+<p>
+
+Cada fotografía representa un capítulo de nuestra vida.
+
+Cada recuerdo guarda una enseñanza.
+
+Cada sonrisa nos recuerda lo afortunados que somos de tenerte.
+
+Hoy queremos recorrer juntos una pequeña parte de esta hermosa historia...
+
+</p>
+
+</section>
+
+<!-- FOTO 2 -->
+
+<section class="fade">
+
+<img src="foto2.jpg" style="width:85%;max-width:900px;">
+
+<h2>Desde el primer día...</h2>
+
+<p>
+
+Desde el primer momento estuviste ahí.
+
+Protegiéndonos.
+
+Cuidándonos.
+
+Amándonos sin esperar nada a cambio.
+
+Ese amor fue el primer regalo que recibimos en la vida.
+
+Y sigue siendo el más grande.
+
+❤️
+
+</p>
+
+</section>
+
+<!-- FOTO 3 -->
+
+<section class="fade">
+
+<img src="foto3.jpg" style="width:85%;max-width:900px;">
+
+<h2>Los recuerdos más bonitos...</h2>
+
+<p>
+
+Los mejores recuerdos de nuestra infancia tienen algo en común...
+
+Siempre estás tú.
+
+Cada Navidad.
+
+Cada cumpleaños.
+
+Cada celebración.
+
+Cada abrazo.
+
+Gracias por llenar nuestra vida de momentos inolvidables.
+
+</p>
+
+</section>
+
+<!-- FOTO 4 -->
+
+<section class="fade">
+
+<img src="foto4.jpg" style="width:85%;max-width:900px;">
+
+<h2>Siempre presente</h2>
+
+<p>
+
+Nunca importó el cansancio.
+
+Nunca importó la dificultad.
+
+Siempre encontraste la manera de estar con nosotros.
+
+Celebrando nuestros logros.
+
+Apoyándonos.
+
+Y creyendo en nosotros incluso cuando nosotros mismos dudábamos.
+
+</p>
+
+</section>
+
+<!-- FOTO 5 -->
+
+<section class="fade">
+
+<img src="foto5.jpg" style="width:85%;max-width:900px;">
+
+<h2>El mejor regalo</h2>
+
+<p>
+
+Dicen que la mayor riqueza de una persona está en su familia.
+
+Y hoy entendemos que todo esto existe gracias al amor que sembraste durante tantos años.
+
+Gracias por construir un hogar lleno de respeto, unión y cariño.
+
+</p>
+
+</section>
+
+<!-- FOTO 6 -->
+
+<section class="fade">
+
+<img src="foto6.jpg" style="width:85%;max-width:900px;">
+
+<h2>El verdadero amor</h2>
+
+<p>
+
+El amor no se demuestra únicamente con palabras.
+
+Se demuestra estando presentes.
+
+Cuidando.
+
+Escuchando.
+
+Perdonando.
+
+Y caminando juntos durante toda la vida.
+
+Gracias por enseñarnos ese ejemplo.
+
+❤️
+
+</p>
+
+</section>
+
+<!-- FOTO 7 -->
+
+<section class="fade">
+
+<img src="foto7.jpg" style="width:85%;max-width:900px;">
+
+<h2>Cada viaje...</h2>
+
+<p>
+
+No importa el lugar.
+
+Lo importante siempre fue compartirlo contigo.
+
+Porque cuando estamos juntos...
+
+Cualquier destino se convierte en un recuerdo inolvidable.
+
+</p>
+
+</section>
+
+<!-- FOTO 8 -->
+
+<section class="fade">
+
+<img src="foto8.jpg" style="width:85%;max-width:900px;">
+
+<h2>Un hogar</h2>
+
+<p>
+
+Un hogar no son paredes.
+
+No son muebles.
+
+No es una casa.
+
+Un verdadero hogar son las personas que lo llenan de amor.
+
+Y tú siempre has sido el corazón de nuestra familia.
+
+</p>
+
+</section>
+
+<!-- FOTO 9 -->
+
+<section class="fade">
+
+<img src="foto9.jpg" style="width:85%;max-width:900px;">
+
+<h2>Gracias...</h2>
+
+<p>
+
+Gracias por cada consejo.
+
+Gracias por cada abrazo.
+
+Gracias por cada sacrificio.
+
+Gracias por cada sonrisa.
+
+Y gracias por nunca dejarnos solos.
+
+Te amamos muchísimo.
+
+❤️
+
+</p>
+
+<button class="btn"
+
+onclick="document.getElementById('capitulo2').scrollIntoView({behavior:'smooth'})">
+
+Continuar la historia ❤️
+
+</button>
+
+</section>
+
+<!-- ============================== -->
+
+<section id="capitulo2" class="fade">
+
+<h1>
+
+El mejor abuelo ❤️
+
+</h1>
+
+<p>
+
+Con el paso del tiempo descubrimos que el amor también crece.
+
+Hoy ese mismo amor que un día recibimos nosotros...
+
+también ilumina la vida de tus nietos.
+
+Y ellos tienen el privilegio de crecer al lado del mejor ejemplo que podrían tener.
+
+</p>
+
+</section>
+
+<!-- ==========================================
+        CAPÍTULO 2 - EL MEJOR ABUELO
+=========================================== -->
+
+<section class="fade">
+
+<img src="foto10.jpg" style="width:85%;max-width:900px;">
+
+<h2>Un amor que sigue creciendo ❤️</h2>
+
+<p>
+
+El tiempo pasó...
+
+Y ese mismo amor con el que formaste una familia...
+
+Hoy también llena de felicidad la vida de tus nietos.
+
+Ellos tienen la fortuna de crecer junto a un abuelo lleno de paciencia, cariño y sabiduría.
+
+</p>
+
+</section>
+
+<!-- FOTO 11 -->
+
+<section class="fade">
+
+<img src="foto11.jpg" style="width:85%;max-width:900px;">
+
+<h2>La tranquilidad de un abrazo</h2>
+
+<p>
+
+No existe un lugar más seguro que tus brazos.
+
+Tu amor siempre ha transmitido paz.
+
+Y hoy, tus nietos también sienten esa tranquilidad que durante tantos años nosotros tuvimos el privilegio de vivir.
+
+❤️
+
+</p>
+
+</section>
+
+<!-- FOTO 12 -->
+
+<section class="fade">
+
+<img src="foto12.jpg" style="width:85%;max-width:900px;">
+
+<h2>Generaciones de amor</h2>
+
+<p>
+
+Dicen que los abuelos consienten más...
+
+Pero nosotros sabemos que simplemente amas con todo tu corazón.
+
+Cada sonrisa de ellos es también un reflejo del hombre maravilloso que eres.
+
+</p>
+
+</section>
+
+<!-- FOTO 13 -->
+
+<section class="fade">
+
+<img src="foto13.jpg" style="width:85%;max-width:900px;">
+
+<h2>El orgullo de nuestra familia</h2>
+
+<p>
+
+Cada celebración tiene un protagonista.
+
+Porque tu presencia hace que cualquier momento sea especial.
+
+Gracias por seguir construyendo recuerdos junto a nosotros.
+
+</p>
+
+</section>
+
+<!-- ==========================================
+        CAPÍTULO 3 - EL EJEMPLO
+=========================================== -->
+
+<section class="fade">
+
+<h1>El hombre que nunca se rinde 💪</h1>
+
+<p>
+
+Nos enseñaste que la verdadera fortaleza no está únicamente en el cuerpo.
+
+Está en levantarse todos los días con ganas de luchar.
+
+En trabajar con honestidad.
+
+En cumplir la palabra.
+
+En proteger a la familia.
+
+Y en nunca rendirse.
+
+</p>
+
+</section>
+
+<!-- FOTO 14 -->
+
+<section class="fade">
+
+<img src="foto14.jpg" style="width:85%;max-width:900px;">
+
+<h2>Disciplina</h2>
+
+<p>
+
+La disciplina fue una de las primeras lecciones que aprendimos de ti.
+
+Cada esfuerzo...
+
+Cada entrenamiento...
+
+Cada meta...
+
+Nos enseñó que los sueños se alcanzan trabajando todos los días.
+
+</p>
+
+</section>
+
+<!-- FOTO 15 -->
+
+<section class="fade">
+
+<img src="foto15.jpg" style="width:85%;max-width:900px;">
+
+<h2>La verdadera fuerza</h2>
+
+<p>
+
+Muchos pueden ser fuertes físicamente.
+
+Pero muy pocos tienen la fortaleza para sostener una familia durante toda una vida.
+
+Esa siempre ha sido tu mayor virtud.
+
+❤️
+
+</p>
+
+</section>
+
+<!-- FOTO 16 -->
+
+<section class="fade">
+
+<img src="foto16.jpg" style="width:85%;max-width:900px;">
+
+<h2>El mejor maestro</h2>
+
+<p>
+
+Nunca necesitaste grandes discursos.
+
+Con tus acciones nos enseñaste todo.
+
+Nos mostraste que el respeto, la humildad y el esfuerzo siempre serán el mejor camino.
+
+Gracias por ser nuestro ejemplo.
+
+</p>
+
+<button class="btn"
+
+onclick="document.getElementById('familia').scrollIntoView({behavior:'smooth'})">
+
+Continuar ❤️
+
+</button>
+
+</section>
+
+<!-- ==========================================
+      NUESTRA FAMILIA
+=========================================== -->
+
+<section id="familia" class="fade">
+
+<h1>Nuestra familia ❤️</h1>
+
+<p>
+
+Todo lo que somos...
+
+Tiene un origen.
+
+Y ese origen eres tú.
+
+Gracias por construir una familia llena de amor, respeto y valores.
+
+Lo que verás a continuación es el reflejo de todo lo que sembraste durante estos 49 años.
+
+</p>
+
+</section>
+
+<!-- ==========================================
+        CAPÍTULO 4 - NUESTRA FAMILIA HOY
+=========================================== -->
+
+<!-- FOTO 17 -->
+
+<section class="fade">
+
+<img src="foto17.jpg" style="width:85%;max-width:900px;">
+
+<h2>Todo comenzó contigo ❤️</h2>
+
+<p>
+
+Mirar esta fotografía es entender que todo el esfuerzo de tantos años dio fruto.
+
+Construiste una familia unida.
+
+Una familia que se respeta.
+
+Que se ama.
+
+Y que siempre estará a tu lado.
+
+Gracias por ser el pilar de nuestro hogar.
+
+</p>
+
+</section>
+
+<!-- FOTO 18 -->
+
+<section class="fade">
+
+<img src="foto18.jpg" style="width:85%;max-width:900px;">
+
+<h2>Cada año es un nuevo motivo para agradecer</h2>
+
+<p>
+
+Los cumpleaños pasan...
+
+Los años avanzan...
+
+Pero nuestro orgullo por ti solamente sigue creciendo.
+
+Porque cada año nos demuestras que nunca dejas de luchar por quienes amas.
+
+</p>
+
+</section>
+
+<!-- FOTO 19 -->
+
+<section class="fade">
+
+<img src="foto19.jpg" style="width:85%;max-width:900px;">
+
+<h2>Mi héroe</h2>
+
+<p>
+
+Desde niño te admiré.
+
+Hoy que soy adulto...
+
+Te admiro todavía más.
+
+Ahora entiendo todos los sacrificios.
+
+Ahora entiendo cada consejo.
+
+Ahora entiendo cuánto amor hay detrás de todo lo que hiciste por nosotros.
+
+Gracias papá.
+
+❤️
+
+</p>
+
+</section>
+
+<!-- FOTO 20 -->
+
+<section class="fade">
+
+<img src="foto20.jpg" style="width:85%;max-width:900px;">
+
+<h2>Nuestro mayor tesoro</h2>
+
+<p>
+
+Las personas más valiosas no son las que tienen más dinero.
+
+Son las que dejan huellas imborrables en el corazón de quienes aman.
+
+Y tú eres exactamente eso para todos nosotros.
+
+</p>
+
+</section>
+
+<!-- FOTO 21 -->
+
+<section class="fade">
+
+<img src="foto21.jpg" style="width:85%;max-width:900px;">
+
+<h2>Un amor que sigue creciendo</h2>
+
+<p>
+
+Ahora también eres inspiración para tus nietos.
+
+Ellos crecerán sabiendo que tuvieron un abuelo trabajador, honesto, fuerte y lleno de amor.
+
+Y eso será un regalo que los acompañará toda la vida.
+
+</p>
+
+</section>
+
+<!-- FOTO 22 -->
+
+<section class="fade">
+
+<img src="foto22.jpg" style="width:85%;max-width:900px;">
+
+<h2>Tu legado ❤️</h2>
+
+<p>
+
+El legado más importante no son las cosas materiales.
+
+Es el amor.
+
+Los valores.
+
+La unión.
+
+El respeto.
+
+Y todo eso vive hoy dentro de nuestra familia gracias a ti.
+
+</p>
+
+</section>
+
+<!-- FOTO 23 -->
+
+<section class="fade">
+
+<img src="foto23.jpg" style="width:85%;max-width:900px;">
+
+<h2>Gracias por existir</h2>
+
+<p>
+
+Si tuviéramos que elegir nuevamente un papá...
+
+Te elegiríamos una y mil veces.
+
+Porque no existe regalo que pueda pagar todo lo que hiciste por nosotros.
+
+Solo podemos decirte...
+
+Gracias.
+
+Te amamos infinitamente.
+
+❤️
+
+</p>
+
+</section>
+
+<!-- ==========================================
+          TRANSICIÓN
+=========================================== -->
+
+<section class="fade" style="background:black;">
+
+<h1 style="font-size:60px;">
+
+Pero...
+
+</h1>
+
+<br>
+
+<h2>
+
+Todavía falta algo...
+
+</h2>
+
+<br><br>
+
+<p>
+
+Durante todos estos años tú has sido quien nos ha sorprendido.
+
+Quien ha estado pendiente de nosotros.
+
+Quien siempre ha dado más de lo que recibe.
+
+Hoy...
+
+Queremos que seas tú quien reciba una sorpresa.
+
+</p>
+
+<br><br>
+
+<button class="btn"
+
+onclick="document.getElementById('contador').scrollIntoView({behavior:'smooth'})">
+
+Continuar ❤️
+
+</button>
+
+</section>
+
+<!-- ==========================================
+         CUENTA REGRESIVA
+=========================================== -->
+
+<section id="contador" class="fade">
+
+<h1>
+
+Tenemos una sorpresa...
+
+🎁
+
+</h1>
+
+<h2 id="countdown"
+
+style="font-size:90px;color:#FFD700;">
+
+5
+
+</h2>
+
+<p>
+
+Prepárate...
+
+Porque esto apenas comienza.
+
+</p>
+
+</section>
+
+<!-- ==========================================
+        REVELACIÓN DEL REGALO
+=========================================== -->
+
+<section id="regalo" class="fade" style="background:#050505;">
+
+<h1 style="font-size:60px;">
+
+🎁
+
+</h1>
+
+<h2>
+
+Haz clic sobre el regalo
+
+</h2>
+
+<br>
+
+<div class="regalo"
+
+onclick="abrirRegalo()">
+
+🎁
+
+</div>
+
+<p>
+
+Este regalo fue preparado con muchísimo amor por toda tu familia.
+
+❤️
+
+</p>
+
+</section>
+
+<!-- ==========================================
+        VIAJE
+=========================================== -->
+
+<section
+
+id="viaje"
+
+class="fade"
+
+style="display:none;">
+
+<h1>
+
+✨ SORPRESA ✨
+
+</h1>
+
+<br>
+
+<h2>
+
+Porque te lo mereces...
+
+</h2>
+
+<br><br>
+
+<p>
+
+Durante toda tu vida nos has regalado tiempo.
+
+Nos has regalado esfuerzo.
+
+Nos has regalado amor.
+
+Nos has regalado tranquilidad.
+
+Nos has regalado recuerdos inolvidables.
+
+<br><br>
+
+Hoy queremos devolverte un poquito de todo eso.
+
+</p>
+
+<br><br>
+
+<div class="card">
+
+<h1>
+
+🌴 PISCILAGO 🌴
+
+</h1>
+
+<h2>
+
+🏨 Hotel El Bosque
+
+</h2>
+
+<br>
+
+<h3>
+
+🍽️ Todo incluido
+
+</h3>
+
+<h3>
+
+🛏️ Hospedaje incluido
+
+</h3>
+
+<h3>
+
+🚗 Viaje familiar
+
+</h3>
+
+<br>
+
+<p>
+
+Queremos regalarte unos días para descansar.
+
+Para disfrutar.
+
+Para sonreír.
+
+Para crear nuevos recuerdos junto a todos nosotros.
+
+Porque nadie merece este viaje más que tú.
+
+❤️
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+       RESERVA ABIERTA
+=========================================== -->
+
+<section class="fade">
+
+<div class="card">
+
+<h1>
+
+📅 Reserva Abierta
+
+</h1>
+
+<br>
+
+<p>
+
+Papá...
+
+No queremos que te preocupes por fechas.
+
+Queremos que disfrutes este regalo cuando tú puedas hacerlo con tranquilidad.
+
+</p>
+
+<br>
+
+<h2>
+
+❤️ Tú eliges la fecha ❤️
+
+</h2>
+
+<br>
+
+<p>
+
+Solo dinos cuándo quieres viajar...
+
+Y nosotros nos encargaremos absolutamente de todo.
+
+</p>
+
+<br>
+
+<button
+
+class="btn"
+
+onclick="document.getElementById('final').scrollIntoView({behavior:'smooth'})">
+
+Continuar ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+let numero=5;
+
+let contador=document.getElementById("countdown");
+
+let intervalo=setInterval(function(){
+
+numero--;
+
+if(numero>0){
+
+contador.innerHTML=numero;
+
+}
+
+else{
+
+contador.innerHTML="🎁";
+
+clearInterval(intervalo);
+
+}
+
+},1000);
+
+function abrirRegalo(){
+
+for(let i=0;i<180;i++){
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.background=
+
+["gold","#FFD700","#ffffff","#f8d64e"][Math.floor(Math.random()*4)];
+
+c.style.animationDuration=(3+Math.random()*3)+"s";
+
+document.body.appendChild(c);
+
+}
+
+document.getElementById("viaje").style.display="flex";
+
+document.getElementById("viaje").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+</script>
+
+<!-- ==========================================
+            MENSAJE FINAL
+=========================================== -->
+
+<section id="final" class="fade">
+
+<img src="foto20.jpg"
+
+style="width:90%;max-width:950px;
+border:6px solid #FFD700;
+border-radius:25px;
+box-shadow:0 0 50px rgba(255,215,0,.45);">
+
+<br><br>
+
+<h1>
+
+Feliz Cumpleaños Papá ❤️
+
+</h1>
+
+<br>
+
+<h2>
+
+Hoy queremos decirte algo...
+
+</h2>
+
+<br>
+
+<p>
+
+Quizás nunca existan las palabras suficientes para agradecer todo lo que has hecho por nosotros.
+
+<br><br>
+
+Gracias por cada madrugada de trabajo.
+
+<br>
+
+Gracias por cada consejo.
+
+<br>
+
+Gracias por cada abrazo.
+
+<br>
+
+Gracias por cada sacrificio.
+
+<br>
+
+Gracias por nunca rendirte.
+
+<br>
+
+Gracias por enseñarnos que la familia siempre será lo más importante.
+
+<br><br>
+
+Nos enseñaste a levantarnos cuando parecía imposible.
+
+Nos enseñaste que la honestidad vale más que cualquier riqueza.
+
+Nos enseñaste que un verdadero hombre cumple su palabra.
+
+Y sobre todo...
+
+Nos enseñaste a amar.
+
+❤️
+
+</p>
+
+<br>
+
+<p>
+
+Hoy somos quienes somos gracias a ti.
+
+Cada uno de nuestros logros también lleva una parte de tu esfuerzo.
+
+Cada sonrisa de nuestra familia también existe gracias a todo lo que sembraste durante tantos años.
+
+</p>
+
+<br>
+
+<h2>
+
+Estamos profundamente orgullosos de ti.
+
+</h2>
+
+<br>
+
+<p>
+
+Orgullosos del hombre que eres.
+
+Orgullosos del esposo que has sido.
+
+Orgullosos del padre que nos regaló toda su vida.
+
+Orgullosos del abuelo maravilloso que hoy llena de felicidad a sus nietos.
+
+</p>
+
+<br>
+
+<h2>
+
+Nunca olvides esto...
+
+</h2>
+
+<br>
+
+<h1 style="font-size:55px;">
+
+TE AMAMOS INFINITAMENTE ❤️
+
+</h1>
+
+</section>
+
+<!-- ==========================================
+             DESPEDIDA
+=========================================== -->
+
+<section class="fade">
+
+<div class="card">
+
+<h1>
+
+Con todo nuestro amor...
+
+❤️
+
+</h1>
+
+<br>
+
+<h2>
+
+Tu esposa
+
+</h2>
+
+<h2>
+
+Tus hijos
+
+</h2>
+
+<h2>
+
+Tus nietos
+
+</h2>
+
+<h2>
+
+Y toda tu familia
+
+</h2>
+
+<br><br>
+
+<p>
+
+Gracias por ser nuestro héroe.
+
+Gracias por ser nuestro ejemplo.
+
+Gracias por enseñarnos que el amor verdadero se demuestra con acciones.
+
+Hoy queremos devolverte una pequeña parte de todo lo que nos has regalado durante tantos años.
+
+Esperamos que disfrutes este viaje tanto como nosotros disfrutamos tenerte en nuestras vidas.
+
+</p>
+
+<br>
+
+<h1>
+
+FELICES 49 AÑOS
+
+🎂❤️
+
+</h1>
+
+<br>
+
+<h2>
+
+NILTON RAMÍREZ
+
+</h2>
+
+<br>
+
+<p>
+
+Siempre serás el corazón de nuestra familia.
+
+</p>
+
+<br>
+
+<button
+
+class="btn"
+
+onclick="window.scrollTo({
+
+top:0,
+
+behavior:'smooth'
+
+})">
+
+⬆ Volver al inicio
+
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+/* Animación al hacer scroll */
+
+const elementos=document.querySelectorAll(".fade");
+
+function mostrarElementos(){
+
+elementos.forEach(el=>{
+
+const top=el.getBoundingClientRect().top;
+
+if(top<window.innerHeight-120){
+
+el.classList.add("show");
+
+}
+
+});
+
+}
+
+window.addEventListener("scroll",mostrarElementos);
+
+mostrarElementos();
+
+</script>
+
+<script>
+
+/*=============================================
+      EFECTO KEN BURNS EN TODAS LAS FOTOS
+=============================================*/
+
+document.querySelectorAll("section img").forEach(img=>{
+
+img.style.transition="transform 18s ease";
+
+img.addEventListener("mouseenter",()=>{
+
+img.style.transform="scale(1.05)";
+
+});
+
+img.addEventListener("mouseleave",()=>{
+
+img.style.transform="scale(1)";
+
+});
+
+});
+
+/*=============================================
+      EFECTO MAQUINA DE ESCRIBIR
+=============================================*/
+
+document.querySelectorAll("h1,h2,p").forEach(el=>{
+
+el.style.opacity="0";
+
+});
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+let elemento=entry.target;
+
+elemento.style.opacity="1";
+
+elemento.style.animation="aparecer 1.4s ease";
+
+}
+
+});
+
+},{threshold:.20});
+
+document.querySelectorAll("h1,h2,p").forEach(el=>{
+
+observer.observe(el);
+
+});
+
+/*=============================================
+      ANIMACION
+=============================================*/
+
+const estilo=document.createElement("style");
+
+estilo.innerHTML=`
+
+@keyframes aparecer{
+
+0%{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes zoomLento{
+
+0%{
+
+transform:scale(1);
+
+}
+
+100%{
+
+transform:scale(1.08);
+
+}
+
+}
+
+section img{
+
+animation:zoomLento 20s alternate infinite;
+
+}
+
+`;
+
+document.head.appendChild(estilo);
+
+/*=============================================
+     CONFETI DORADO MEJORADO
+=============================================*/
+
+function lanzarConfeti(){
+
+for(let i=0;i<250;i++){
+
+let c=document.createElement("div");
+
+c.style.position="fixed";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.top="-20px";
+
+c.style.width=(6+Math.random()*10)+"px";
+
+c.style.height=(10+Math.random()*15)+"px";
+
+c.style.background=["gold","#FFD700","#fff7c2","#ffffff"][Math.floor(Math.random()*4)];
+
+c.style.opacity=.9;
+
+c.style.transform="rotate("+Math.random()*360+"deg)";
+
+c.style.pointerEvents="none";
+
+c.style.zIndex="9999";
+
+c.style.transition="all "+(3+Math.random()*3)+"s linear";
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+
+c.style.top="110vh";
+
+c.style.transform="rotate(900deg)";
+
+},50);
+
+setTimeout(()=>{
+
+c.remove();
+
+},7000);
+
+}
+
+}
+
+/*=============================================
+    CORRECCIÓN DEL REGALO
+=============================================*/
+
+function abrirRegalo(){
+
+lanzarConfeti();
+
+const viaje=document.getElementById("viaje");
+
+viaje.style.display="flex";
+
+viaje.classList.add("show");
+
+viaje.scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+/*=============================================
+      DESTELLOS DORADOS
+=============================================*/
+
+setInterval(()=>{
+
+const estrella=document.createElement("div");
+
+estrella.innerHTML="✨";
+
+estrella.style.position="fixed";
+
+estrella.style.left=Math.random()*100+"vw";
+
+estrella.style.top=Math.random()*100+"vh";
+
+estrella.style.fontSize=(10+Math.random()*25)+"px";
+
+estrella.style.opacity=".8";
+
+estrella.style.pointerEvents="none";
+
+estrella.style.zIndex="999";
+
+document.body.appendChild(estrella);
+
+setTimeout(()=>{
+
+estrella.remove();
+
+},2500);
+
+},400);
+
+</script>
